@@ -63,7 +63,7 @@ Yasser El Jarida · Nawfal Abbassi · Ayoub Elkhouzari · Youness Soussou · Abd
 ---
 
 ## 🤝 Collaborations & Funding
-- 🇬🇧 British Council: Strengthening Climate Resilience in Morocco (with Cardiff Met)
+- 🇬🇧 British Council: Strengthening Climate Resilience in Morocco (with Cardiff Met); project closing event and UK–Morocco Technology Network MoU signing at UM6P, December 2026
 - 🇩🇪 Erasmus+ KA171: Mobility Program with Ruhr University Bochum
 - 🇫🇷 Université Paris Cité and UM6P: LCARS (Leveraging Clustering to Advance Recommender Systems)
 - 🏢 Henceforth: Ph.D. student grant, AI-Based Robust Speaker Identification under Challenging Acoustic Environments
