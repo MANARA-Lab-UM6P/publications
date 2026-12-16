@@ -6,7 +6,7 @@ College of Computing, University Mohammed VI Polytechnic (UM6P), Morocco.
 > Entries follow the CV of the lab director, Prof. Youssef Iraqi: his name is in **bold**, and supervised students and postdoctoral fellows are <ins>underlined</ins>. Numbers such as [J79] or [C94] are the entry numbers in the CV (J: journals, C: conferences and workshops, A: abstracts and posters, P: patents, PA: patent applications).
 > A linked entry number opens the PDF hosted on the [personal webpage of Prof. Iraqi](https://dr-youssef-iraqi.github.io/publications.html): the published version for open-access papers, otherwise the accepted manuscript. The DOI links to the publisher's version. For granted patents, the entry number links to the patent on Google Patents.
 > 📦 Denotes a paper with accompanying reproducibility code in the [MANARA Lab GitHub organization](https://github.com/MANARA-Lab-UM6P).
-> This list covers 2021 to the present: 36 journal papers, 24 conference and workshop papers, and 2 abstracts. For the complete record, including earlier work, see the [publications page](https://dr-youssef-iraqi.github.io/publications.html), [Google Scholar](https://scholar.google.com/citations?user=0LdsuWgAAAAJ&hl=en), and [ORCID](https://orcid.org/0000-0003-0112-2600).
+> This list covers 2021 to the present: 36 journal papers, 25 conference and workshop papers, and 2 abstracts. For the complete record, including earlier work, see the [publications page](https://dr-youssef-iraqi.github.io/publications.html), [Google Scholar](https://scholar.google.com/citations?user=0LdsuWgAAAAJ&hl=en), and [ORCID](https://orcid.org/0000-0003-0112-2600).
 
 ---
 
@@ -128,7 +128,8 @@ A curated set of representative outputs across the lab's research themes.
 
 ### 2027
 
-- **[C97]** <ins>Imane Akdim</ins>, Loubna Mekouar, **Youssef Iraqi**, and Mohamed Nadif, Enhancing Recommendation with Joint Clustering and Graph-Based Representation Learning, 49<sup>th</sup> European Conference on Information Retrieval (ECIR), LNCS, Springer, Southampton, UK, 21-25 March 2027 (to appear).
+- **[C98]** <ins>Imane Akdim</ins>, Loubna Mekouar, **Youssef Iraqi**, and Mohamed Nadif, Enhancing Recommendation with Joint Clustering and Graph-Based Representation Learning, 49<sup>th</sup> European Conference on Information Retrieval (ECIR), LNCS, Springer, Southampton, UK, 21-25 March 2027 (to appear).
+- **[C97]** Rumana Faruque, Issam Damaj, Vera Ndrecaj, and **Youssef Iraqi**, When AI Speaks for the Public: Auditing the Fidelity of Climate Perceptions in Morocco, 19<sup>th</sup> International Conference on Climate Change: Impacts & Responses, Common Ground Research Networks, Johannesburg, South Africa, 20-22 January 2027 (to appear).
 - **[C96]** <ins>Imane Akdim</ins>, Ali Asghar Bataleblu, Tobias Eberle, Markus Zanker, Matthias Fuchs, Wolfram Höpken, Loubna Mekouar, and **Youssef Iraqi**, Exploring Hedonic and Eudaimonic Tourism Experiences in Online Reviews Using Transformers and LLMs, Information and Communication Technologies in Tourism 2027 - Proceedings of the ENTER 2027 eTourism Conference, Springer, Madrid, Spain, 12-16 January 2027 (to appear).
 
 ### 2026
